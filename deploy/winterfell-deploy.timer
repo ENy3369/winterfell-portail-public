@@ -1,0 +1,11 @@
+# /etc/systemd/system/winterfell-deploy.timer
+# Regarde GitHub chaque minute.
+[Unit]
+Description=Regarde GitHub chaque minute pour Winterfell
+
+[Timer]
+OnBootSec=2min
+OnUnitInactiveSec=1min
+
+[Install]
+WantedBy=timers.target

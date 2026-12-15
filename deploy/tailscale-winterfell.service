@@ -1,0 +1,23 @@
+# /etc/systemd/system/tailscale-winterfell.service
+# Deuxième identité Tailscale du Pi, seulement pour le lien public de Winterfell.
+# Indépendante de tailscaled.service, qui garde son nom et le lien de « autre-site ».
+[Unit]
+Description=Lien public Winterfell (Tailscale Funnel)
+Wants=network-online.target
+After=network-online.target apache2.service
+
+[Service]
+Type=notify
+DynamicUser=yes
+StateDirectory=tailscale-winterfell
+StateDirectoryMode=0700
+RuntimeDirectory=tailscale-winterfell
+ExecStart=/usr/sbin/tailscaled --tun=userspace-networking --statedir=/var/lib/tailscale-winterfell --socket=/run/tailscale-winterfell/tailscaled.sock --port=0
+# Sans ce blocage, les appareils Tailscale atteindraient par cette identité tout ce qui est interne au Pi
+# (base de données, etc.). Le lien public passe par 127.0.0.2:8000, qui ne mène qu'au site.
+IPAddressDeny=127.0.0.1 ::1
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

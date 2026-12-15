@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Maître Corbin, croupier">
+  <g class="c-body">
+    <!-- buste : gilet prune, chemise, nœud papillon doré -->
+    <path d="M18 240 C22 200 50 176 92 170 L148 170 C190 176 218 200 222 240 Z" fill="#2a2233"/>
+    <path d="M18 240 C22 200 50 176 92 170 L148 170 C190 176 218 200 222 240" fill="none" stroke="#e3b960" stroke-width="2.5"/>
+    <path d="M96 170 L120 226 L144 170 Z" fill="#e9edf0"/>
+    <path d="M96 170 L120 226 M144 170 L120 226" stroke="#aab4bd" stroke-width="2"/>
+    <circle cx="86" cy="206" r="3.4" fill="#e3b960"/><circle cx="154" cy="206" r="3.4" fill="#e3b960"/>
+    <path d="M120 182 L98 170 L98 194 Z M120 182 L142 170 L142 194 Z" fill="#e3b960"/>
+    <circle cx="120" cy="182" r="6" fill="#b8862f"/>
+    <!-- plumes du cou -->
+    <path d="M84 172 l8 -16 l6 14 l8 -16 l6 16 l8 -16 l6 16 l8 -16 l6 14 l8 -16 l4 20 Z" fill="#1c222c"/>
+    <!-- huppe -->
+    <path d="M106 66 q-8 -18 4 -28 q0 14 8 20 q0 -18 16 -22 q-8 12 -4 24 q6 -10 18 -8 q-10 6 -12 16 Z" fill="#1c222c"/>
+    <!-- tête -->
+    <ellipse cx="120" cy="112" rx="50" ry="52" fill="#1c222c"/>
+    <path d="M80 92 C88 70 112 62 132 64" fill="none" stroke="#3a4a63" stroke-width="9" stroke-linecap="round" opacity=".7"/>
+    <!-- sourcils -->
+    <path d="M84 86 L112 92 M130 88 L154 82" stroke="#0e1117" stroke-width="5" stroke-linecap="round"/>
+    <!-- yeux -->
+    <g class="c-eyes">
+      <circle cx="100" cy="104" r="12" fill="#f5f1e6"/><circle cx="140" cy="102" r="10" fill="#f5f1e6"/>
+      <circle cx="103" cy="105" r="6.5" fill="#111"/><circle cx="142" cy="103" r="5.5" fill="#111"/>
+      <circle cx="105" cy="102" r="2.2" fill="#fff"/><circle cx="144" cy="100" r="1.8" fill="#fff"/>
+    </g>
+    <!-- monocle et sa chaîne -->
+    <circle cx="140" cy="102" r="15" fill="#ffffff14" stroke="#e3b960" stroke-width="3.2"/>
+    <path d="M152 112 Q168 140 154 172" fill="none" stroke="#e3b960" stroke-width="1.6"/>
+    <!-- bec -->
+    <path d="M106 118 C134 112 170 120 188 138 C160 138 134 136 108 134 Z" fill="#454b56"/>
+    <path d="M108 134 C134 136 158 138 182 140 C160 152 132 152 110 144 Z" fill="#30343c"/>
+    <path d="M114 120 C138 117 162 124 178 134" fill="none" stroke="#7c8491" stroke-width="2" stroke-linecap="round"/>
+    <ellipse cx="124" cy="124" rx="3" ry="2" fill="#1a1d22"/>
+  </g>
+  <!-- aile avec les cartes -->
+  <g class="c-hand">
+    <rect x="186" y="168" width="22" height="31" rx="3" fill="#f5f1e6" stroke="#c9c1ae" transform="rotate(-18 197 184)"/>
+    <rect x="194" y="166" width="22" height="31" rx="3" fill="#24394b" stroke="#f5f1e6" stroke-width="2" transform="rotate(6 205 182)"/>
+    <path d="M158 240 C168 216 180 204 198 198 L210 214 C194 220 186 230 182 240 Z" fill="#2a2233"/>
+    <path d="M192 196 l14 2 l-2 8 l10 0 l-4 8 l8 2 l-10 8 C200 222 192 214 190 206 Z" fill="#1c222c"/>
+  </g>
+</svg>

@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Dreamybull, croupier">
+  <g class="c-body">
+    <!-- dreadlocks, derrière la tête -->
+    <g fill="none" stroke-linecap="round">
+      <g stroke="#3a281b" stroke-width="10">
+        <path d="M84 66 C70 102 66 142 70 184"/><path d="M92 60 C78 104 78 150 84 196"/><path d="M78 80 C62 112 58 150 62 180"/>
+        <path d="M156 66 C170 102 174 142 170 184"/><path d="M148 60 C162 104 162 150 156 196"/><path d="M162 80 C178 112 182 150 178 180"/>
+      </g>
+      <g stroke="#5d4331" stroke-width="2" stroke-dasharray="5 6">
+        <path d="M84 66 C70 102 66 142 70 184"/><path d="M92 60 C78 104 78 150 84 196"/><path d="M78 80 C62 112 58 150 62 180"/>
+        <path d="M156 66 C170 102 174 142 170 184"/><path d="M148 60 C162 104 162 150 156 196"/><path d="M162 80 C178 112 182 150 178 180"/>
+      </g>
+    </g>
+    <!-- cou -->
+    <path d="M104 146 L104 176 L136 176 L136 146 Z" fill="#7a4c31"/>
+    <path d="M104 160 Q120 168 136 160 L136 152 Q120 160 104 152 Z" fill="#663e27" opacity=".6"/>
+    <!-- buste : gilet noir, chemise, nœud papillon rouge -->
+    <path d="M18 240 C22 200 50 176 92 170 L148 170 C190 176 218 200 222 240 Z" fill="#1d2228"/>
+    <path d="M18 240 C22 200 50 176 92 170 L148 170 C190 176 218 200 222 240" fill="none" stroke="#e3b960" stroke-width="2.5"/>
+    <path d="M96 170 L120 226 L144 170 Z" fill="#f3efe6"/>
+    <path d="M96 170 L120 226 M144 170 L120 226" stroke="#c9c1ae" stroke-width="2"/>
+    <circle cx="120" cy="204" r="2.6" fill="#1d2228"/><circle cx="120" cy="218" r="2.6" fill="#1d2228"/>
+    <circle cx="86" cy="206" r="3.4" fill="#e3b960"/><circle cx="154" cy="206" r="3.4" fill="#e3b960"/>
+    <path d="M120 182 L98 170 L98 194 Z M120 182 L142 170 L142 194 Z" fill="#b3191f"/>
+    <circle cx="120" cy="182" r="6" fill="#8e1217"/>
+    <!-- quelques locks devant les épaules -->
+    <g fill="none" stroke-linecap="round" stroke="#3a281b" stroke-width="9">
+      <path d="M80 150 C76 170 74 186 76 206"/><path d="M160 150 C164 170 166 186 164 206"/>
+    </g>
+    <g fill="none" stroke="#5d4331" stroke-width="2" stroke-dasharray="5 6"><path d="M80 150 C76 170 74 186 76 206"/><path d="M160 150 C164 170 166 186 164 206"/></g>
+    <!-- oreilles -->
+    <ellipse cx="80" cy="110" rx="6.5" ry="10" fill="#7a4c31"/><ellipse cx="160" cy="110" rx="6.5" ry="10" fill="#7a4c31"/>
+    <!-- tête -->
+    <ellipse cx="120" cy="106" rx="40" ry="50" fill="#85553a"/>
+    <path d="M82 116 C84 142 100 156 120 157 C140 156 156 142 158 116 C152 136 138 148 120 149 C102 148 88 136 82 116 Z" fill="#6e442d" opacity=".55"/>
+    <ellipse cx="120" cy="74" rx="22" ry="10" fill="#b07c57" opacity=".45"/>
+    <!-- cheveux tirés en arrière : la racine, haut sur le front -->
+    <path d="M80 98 C76 66 96 48 120 48 C144 48 164 66 160 98 C156 76 140 62 120 62 C100 62 84 76 80 98 Z" fill="#3a281b"/>
+    <!-- boucle d'oreille plume -->
+    <g stroke="#d8c48f" fill="none" stroke-width="1.6"><circle cx="161" cy="121" r="3.2"/><path d="M161 124 L161 131"/></g>
+    <path d="M161 131 C156 138 157 148 161 154 C165 148 166 138 161 131 Z" fill="#e8dcb8" stroke="#b9a676" stroke-width="1"/>
+    <path d="M161 133 L161 152 M161 138 l-3 3 M161 143 l3 3 M161 147 l-3 3" stroke="#b9a676" stroke-width=".9"/>
+    <!-- sourcils -->
+    <path class="c-calm" d="M95 92 Q104 87 113 91 M127 91 Q136 87 145 92" fill="none" stroke="#2a1c12" stroke-width="3.2" stroke-linecap="round"/>
+    <!-- la tête quand il saute : yeux au ciel, sourcils haussés -->
+    <g class="c-bust">
+      <path d="M94 86 Q104 79 114 85 M126 85 Q136 79 146 86" fill="none" stroke="#2a1c12" stroke-width="3.2" stroke-linecap="round"/>
+      <ellipse cx="105" cy="105" rx="8.5" ry="6.5" fill="#f4eee4"/><ellipse cx="135" cy="105" rx="8.5" ry="6.5" fill="#f4eee4"/>
+      <circle cx="106" cy="100" r="4" fill="#3b2416"/><circle cx="134" cy="100" r="4" fill="#3b2416"/>
+      <circle cx="106" cy="99.4" r="1.8" fill="#0d0805"/><circle cx="134" cy="99.4" r="1.8" fill="#0d0805"/>
+      <path d="M96 101 Q105 96.5 114 101 L114 97 Q105 93 96 97 Z M126 101 Q135 96.5 144 101 L144 97 Q135 93 126 97 Z" fill="#85553a"/>
+      <path d="M96 101 Q105 96.5 114 101 M126 101 Q135 96.5 144 101" fill="none" stroke="#24170f" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M97 110 Q105 113 113 110 M127 110 Q135 113 143 110" fill="none" stroke="#5e3a26" stroke-width="1.2" stroke-linecap="round"/>
+    </g>
+    <!-- yeux rieurs -->
+    <g class="c-eyes">
+      <path d="M98 104 Q105 98 112 104" fill="none" stroke="#24170f" stroke-width="3" stroke-linecap="round"/>
+      <path d="M128 104 Q135 98 142 104" fill="none" stroke="#24170f" stroke-width="3" stroke-linecap="round"/>
+      <path d="M99 108 Q105 111 111 108 M129 108 Q135 111 141 108" fill="none" stroke="#5e3a26" stroke-width="1.4" stroke-linecap="round"/>
+    </g>
+    <!-- lunettes rondes, monture fine dorée -->
+    <g fill="#ffffff1c" stroke="#e2cf9c" stroke-width="2.6">
+      <circle cx="105" cy="104" r="13.5"/><circle cx="135" cy="104" r="13.5"/>
+    </g>
+    <path d="M118.5 102 Q120 99 121.5 102 M91.5 101 L80 98 M148.5 101 L160 98" fill="none" stroke="#e2cf9c" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M96 98 Q99 93 104 92 M126 98 Q129 93 134 92" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" opacity=".55"/>
+    <!-- nez -->
+    <path d="M117 110 C116 117 112 120 113 124 Q120 128 127 124 C128 120 124 117 123 110" fill="#774a31" opacity=".7"/>
+    <ellipse cx="115.5" cy="123.5" rx="2.6" ry="1.6" fill="#3d2618"/><ellipse cx="124.5" cy="123.5" rx="2.6" ry="1.6" fill="#3d2618"/>
+    <!-- moustache fine -->
+    <path d="M104 132 Q112 127 120 129 Q128 127 136 132 Q128 130.5 120 131.5 Q112 130.5 104 132 Z" fill="#24170f"/>
+    <!-- grand sourire -->
+    <g class="c-calm">
+      <path d="M103 134 Q120 154 137 134 Q120 139 103 134 Z" fill="#4a1f1a" stroke="#6b3a2c" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M106 135.5 Q120 139.5 134 135.5 Q132 141 120 142 Q108 141 106 135.5 Z" fill="#fbf8f2"/>
+      <path d="M110 147 Q120 151 130 147" fill="none" stroke="#6b3a2c" stroke-width="1.4" stroke-linecap="round" opacity=".7"/>
+    </g>
+    <!-- la bouche quand il saute : grande ouverte, la langue sortie -->
+    <g class="c-bust">
+      <path d="M108 136 Q109 133 120 133 Q131 133 132 136 Q133 150 120 152 Q107 150 108 136 Z" fill="#3d1513" stroke="#6b3a2c" stroke-width="1.5"/>
+      <path d="M111 135.4 Q120 133.6 129 135.4 L128.5 138.6 Q120 137.4 111.5 138.6 Z" fill="#fbf8f2"/>
+      <path d="M111 146 Q113 140 120 140 Q127 140 129 146 Q127 151.5 120 151.5 Q113 151.5 111 146 Z" fill="#d9707a"/>
+      <path d="M120 141.5 L120 147" stroke="#b5525c" stroke-width="1.2" stroke-linecap="round"/>
+      <path d="M150 86 Q153 92 150 95 Q147 92 150 86 Z" fill="#bfe3f5" stroke="#7fb7d4" stroke-width=".8"/>
+    </g>
+    <!-- petite barbe au menton -->
+    <path d="M110 152 Q120 158 130 152 Q127 163 120 165 Q113 163 110 152 Z" fill="#24170f"/>
+    <path d="M100 146 Q104 151 108 152 M140 146 Q136 151 132 152" fill="none" stroke="#24170f" stroke-width="1.6" stroke-linecap="round" opacity=".7"/>
+  </g>
+  <!-- main avec les cartes -->
+  <g class="c-hand">
+    <rect x="186" y="168" width="22" height="31" rx="3" fill="#f5f1e6" stroke="#c9c1ae" transform="rotate(-18 197 184)"/>
+    <rect x="194" y="166" width="22" height="31" rx="3" fill="#b3191f" stroke="#f5f1e6" stroke-width="2" transform="rotate(6 205 182)"/>
+    <path d="M158 240 C168 216 180 204 198 198 L210 214 C194 220 186 230 182 240 Z" fill="#1d2228"/>
+    <circle cx="203" cy="203" r="11" fill="#85553a"/>
+    <path d="M196 200 q7 -5 14 0" fill="none" stroke="#6e442d" stroke-width="2"/>
+  </g>
+</svg>
